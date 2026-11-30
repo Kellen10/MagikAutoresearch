@@ -4,11 +4,11 @@ In March, Andrej Karpathy put out [autoresearch](https://github.com/karpathy/aut
 
 > Who knew early singularity could be this fun? :)
 
-I'm in the middle of reading *The Singularity Is Near*, so obviously I had to try it on my own research.
+As an avid singularity discusser, I had to check it out myself, so I ran it on a research project I already had going: adding mobility to MAGIk.
 
 The setup is simple. The agent gets one file it can change and a benchmark it can't. It makes a change, runs the benchmark, keeps the change if the score got better, and tosses it if not. Then you walk away and let it go.
 
-I pointed it at [MAGIk](https://github.com/Kellen10/MAGIk), my genetic algorithm for switching off as many sensors as possible in a wireless sensor network while still keeping every point covered by at least *k* of them. This version uses the mobile variant, where each sensor is allowed to move a short distance first.
+Quick background: [MAGIk](https://github.com/Kellen10/MAGIk) is my genetic algorithm for switching off as many sensors as possible in a wireless sensor network while every point stays covered by at least *k* of them. The mobile version lets each sensor move a short distance first.
 
 ## What happened
 
