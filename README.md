@@ -1,6 +1,6 @@
 # MAGIk Autoresearch
 
-This was me playing around with Andrej Karpathy's [autoresearch](https://github.com/karpathy/autoresearch) on my own research.
+This was me playing around with Andrej Karpathy's [autoresearch](https://github.com/karpathy/autoresearch) on my own research. When he released it, he joked about how fun the early singularity turned out to be. I'm currently reading *The Singularity Is Near*, so I had to see it for myself.
 
 The idea behind autoresearch: give an AI agent one file it's allowed to change, a benchmark it isn't allowed to touch, and a simple rule. Make an edit, run the benchmark, keep the edit if the score got better, throw it out if it didn't, and log the result. Then let it go.
 
