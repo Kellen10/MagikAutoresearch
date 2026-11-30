@@ -15,7 +15,7 @@ The agent worked on the two medium scenarios: 300 sensors in a 100 × 100 field,
 - **It landed at about 70 active sensors on average,** down from 71.5 for plain greedy.
 - **Then it went after speed.** A full benchmark went from 86 seconds to 4.3 seconds at the same score.
 
-The first row in the log (150.5 active sensors) was only a 5-generation smoke test of the original GA, because it was too slow to run in full. It isn't a fair baseline, so don't read it as "the agent made it 2x better." The more honest takeaway is that a fast greedy-plus-swap heuristic does about as well as the GA here, in a fraction of the time. I hadn't really tried that during the original research.
+A note on the numbers: the first row in the log (150.5) is a 5-generation smoke test of the original GA, not a full run, so it isn't a baseline to compare against. This was a weekend experiment on the mobile variant, not a rematch with the published MAGIk; those results are in the paper. What I wanted to see was where an agent would take the problem when left alone, and it went somewhere I hadn't: fast greedy heuristics instead of evolution.
 
 ## Files
 
