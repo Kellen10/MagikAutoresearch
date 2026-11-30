@@ -1,8 +1,12 @@
 # MAGIk Autoresearch
 
-This was me playing around with Andrej Karpathy's [autoresearch](https://github.com/karpathy/autoresearch) on my own research. When he released it, he joked about how fun the early singularity turned out to be. I'm currently reading *The Singularity Is Near*, so I had to see it for myself.
+In March, Andrej Karpathy put out [autoresearch](https://github.com/karpathy/autoresearch) as a weekend project and then [followed it up](https://x.com/karpathy) with:
 
-The idea behind autoresearch: give an AI agent one file it's allowed to change, a benchmark it isn't allowed to touch, and a simple rule. Make an edit, run the benchmark, keep the edit if the score got better, throw it out if it didn't, and log the result. Then let it go.
+> Who knew early singularity could be this fun? :)
+
+I'm in the middle of reading *The Singularity Is Near*, so obviously I had to try it on my own research.
+
+The setup is simple. The agent gets one file it can change and a benchmark it can't. It makes a change, runs the benchmark, keeps the change if the score got better, and tosses it if not. Then you walk away and let it go.
 
 I pointed it at [MAGIk](https://github.com/Kellen10/MAGIk), my genetic algorithm for switching off as many sensors as possible in a wireless sensor network while still keeping every point covered by at least *k* of them. This version uses the mobile variant, where each sensor is allowed to move a short distance first.
 
@@ -15,7 +19,7 @@ The agent worked on the two medium scenarios: 300 sensors in a 100 × 100 field,
 - **It landed at about 70 active sensors on average,** down from 71.5 for plain greedy.
 - **Then it went after speed.** A full benchmark went from 86 seconds to 4.3 seconds at the same score.
 
-A note on the numbers: the first row in the log (150.5) is a 5-generation smoke test of the original GA, not a full run, so it isn't a baseline to compare against. This was a weekend experiment on the mobile variant, not a rematch with the published MAGIk; those results are in the paper. What I wanted to see was where an agent would take the problem when left alone, and it went somewhere I hadn't: fast greedy heuristics instead of evolution.
+Quick note on that 150.5 in the first row of the log: that's just a 5-generation smoke test of the original GA, not a real baseline. This was me messing around on the mobile variant, not a rematch with the published MAGIk (that's what the paper is for). Mostly I wanted to see where an agent would take the problem on its own, and it went somewhere I didn't expect: greedy heuristics instead of evolution.
 
 ## Files
 
